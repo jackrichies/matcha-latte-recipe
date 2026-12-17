@@ -12,6 +12,7 @@ Tip: water above 80°C scorches matcha irreversibly bitter—75°C keeps it swee
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 500, "entry must fit the 1-500 character gate"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
